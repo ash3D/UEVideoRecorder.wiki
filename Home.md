@@ -3,8 +3,7 @@ Welcome to the UEVideoRecorder wiki!
 This plugin requires additional libraries to be installed:
 
 Boost. Download the latest version and extract archive. Then create directory named boost at /UE4 root/Engine/Source/ThirdParty and create there file boost.Build.cs with the following content:
-using UnrealBuildTool;
-
+               using UnrealBuildTool;
                public class boost : ModuleRules
                {
                   public boost(TargetInfo Target)
@@ -29,8 +28,8 @@ Build the solution.
 
 Create directory with name VideoRecorder at /UE4 root/Engine/Source/ThirdParty, create there file VideoRecorder.Build.cs with the following content:
 
-using UnrealBuildTool;
-using System.IO;
+    using UnrealBuildTool;
+    using System.IO;
 
     public class VideoRecorder : ModuleRules
     {
