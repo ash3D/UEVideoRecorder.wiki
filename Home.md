@@ -56,3 +56,5 @@ where PATH_TO_VIDEO_RECORDER_REPO is path to cloned repository.
 Also do not forget to place FFmpeg dlls at appropriate location (for example along to application .exe this plugin is used with).
 
 Note that this plugin has some DX11-specifiic performance optimizations so using it with other rendering APIs can result in poor performance.
+
+More detailed plugin setup instructions can be found [here](https://github.com/ash3D/UEVideoRecorder/files/2088127/VideoRecorder_Guie.docx) (provided by [yvasquezmonoku](https://github.com/yvasquezmonoku)).
